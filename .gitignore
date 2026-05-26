@@ -1,0 +1,10 @@
+# Local Virtual Environments
+venv/
+.venv/
+env/
+
+# Python caching logs
+__pycache__/
+*.pyc
+.DS_Store
+
